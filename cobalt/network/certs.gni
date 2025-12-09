@@ -65,6 +65,7 @@ network_certs = [
   "//cobalt/content/ssl/certs/8cb5ee0f.0",
   "//cobalt/content/ssl/certs/8d86cdd1.0",
   "//cobalt/content/ssl/certs/8d89cda1.0",
+  "//cobalt/content/ssl/certs/8e28e456.0",
   "//cobalt/content/ssl/certs/8f103249.0",
   "//cobalt/content/ssl/certs/90c5a3c8.0",
   "//cobalt/content/ssl/certs/930ac5d2.0",
